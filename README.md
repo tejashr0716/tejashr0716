@@ -68,6 +68,16 @@ I work primarily with **Python, FastAPI, and SQL** to develop backend services, 
 
 ## 🚀 Projects
 
+### Tested project highlights
+
+- **Live Online Bidding Platform** — Added Redis script-cache recovery and handled **5,000 local bid attempts across 50 workers** at **11,561 attempts/sec** and **2.92 ms p50 latency**, with zero duplicated or missing sequence IDs among accepted bids. [GitHub](https://github.com/tejashr0716/live-online-bidding-platform/commit/37a820c)
+- **Digital Shagun** — Bound payment verification to the original Razorpay order and verified signed webhook replay handling in the **14-test backend suite**. The TF-IDF recommender measured **0.31 ms median** across **1,000 local calls** on four seeded goals. [GitHub](https://github.com/tejashr0716/digital-shagun-wedding-registry/commit/a49a513)
+- **E-Commerce Catalog** — Fixed inventory stream cleanup and verified **10 disconnect-and-reconnect cycles** with a one-client limit. The MySQL-backed API served **600 seeded products across 39 categories**, with **67 Python tests passing**. [GitHub](https://github.com/tejashr0716/ecommerce-product-catalog/commit/5908b4e)
+- **Movie Ticket Booking** — Added bounded Redis connection pooling and owner-checked seat release. In a **1,000-request local contention test** against one seat, **one temporary hold succeeded** and **999 requests returned HTTP 409**. [GitHub](https://github.com/tejashr0716/movie-ticket-booking-system/commit/ab4ea25)
+- **SAP ERP and FinSight Integration** — Limited circuit-breaker recovery to **one probe at a time**. Reconciled **60 simulated SAP documents** to **₹1,672,500 per side** with zero difference. [GitHub](https://github.com/tejashr0716/custom-api-integration-erp-analytics/commit/a402992)
+- **Loan Application Portal** — Added applicant input validation and verified the **six-step** browser flow, **five demo lender offers**, and a displayed **₹12,896 monthly EMI** on ₹6 lakh at 10.5% over five years. [GitHub](https://github.com/tejashr0716/online-loan-application-portal/commit/772c279)
+- **PCA Pipeline** — Applied backpressure before upload parsing and independently verified that reducing **100 features to 12 components** retained **99.719% variance** across **1,921 clean rows** from a 2,000-row synthetic dataset. [GitHub](https://github.com/tejashr0716/pca-dimension-reduction/commit/41d4858)
+
 ### 🚗 [Fleet (Real-Time Vehicle Tracking Demo)](https://github.com/tejashr0716/fleet)
 *May 2026 – Present | Associated with KodNest*
 - Created a dashboard to register vehicles, start simulated trips, view live location updates, and review completed trips.
